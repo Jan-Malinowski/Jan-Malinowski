@@ -9,7 +9,3 @@
 ![](https://github-readme-stats.vercel.app/api?username=Jan-Malinowski&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jan-Malinowski&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Jan-Malinowski&theme=transparent&hide_border=true)
-<br/>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Jan-Malinowski&theme=transparent&no-frame=true&no-bg=true&margin-w=4)
